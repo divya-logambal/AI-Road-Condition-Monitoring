@@ -1,0 +1,34 @@
+[
+  {
+    "model": "YOLOv8",
+    "mAP50": 0.7644,
+    "mAP50-95": 0.3909,
+    "precision": 0.8608,
+    "recall": 0.5819,
+    "fps": 15.53
+  },
+  {
+    "model": "YOLOv11",
+    "mAP50": 0.7796,
+    "mAP50-95": 0.5044,
+    "precision": 0.8645,
+    "recall": 0.6074,
+    "fps": 15.39
+  },
+  {
+    "model": "Faster R-CNN",
+    "mAP50": 0.591,
+    "mAP50-95": 0.2932,
+    "precision": 0.4092,
+    "recall": 0.6957,
+    "fps": 0.33
+  },
+  {
+    "model": "OpenCV",
+    "mAP50": 0.0047,
+    "mAP50-95": 0.0024,
+    "precision": 0.0307,
+    "recall": 0.0279,
+    "fps": 63.4
+  }
+]
