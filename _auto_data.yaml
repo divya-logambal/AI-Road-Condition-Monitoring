@@ -1,0 +1,5 @@
+train: C:\Users\USER\Downloads\Road_Project\dataset\archive\train\images
+val: C:\Users\USER\Downloads\Road_Project\dataset\archive\valid\images
+names:
+  0: pothole
+  1: crack
